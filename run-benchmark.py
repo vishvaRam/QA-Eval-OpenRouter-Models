@@ -21,7 +21,7 @@ INPUT_CSV = "Data/JEE_sampled_english_100_per_subject.csv"
 OUTPUT_CSV = "Data/JEE_benchmark_results.csv"
 RESULTS_COLUMN = "model_generations"
 
-MODEL_NAME = os.getenv("OPENROUTER_MODEL", "anthropic/claude-haiku-5.5")
+MODEL_NAME = os.getenv("OPENROUTER_MODEL", "google/gemini-4-hydrogen")
 REASONING_EFFORT = (
     "medium"  # Options: "none", "minimal", "low", "medium", "high", "xhigh" (or None)
 )

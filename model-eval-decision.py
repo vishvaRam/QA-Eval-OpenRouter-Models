@@ -25,7 +25,7 @@ GENERATIONS_COLUMN = "model_generations"
 EVALUATIONS_COLUMN = "model_evaluations"
 
 DECISIONS_ENDPOINT = "https://openrouter.ai/api/alpha/decisions"
-EVAL_MODEL_NAME = "liquid/d1.2-ultra"
+EVAL_MODEL_NAME = "liquid/d1.3-ultra"
 NOUL_THRESHOLD = 0.5  # Probability threshold for type="noul" decisions
 
 # Liquid d1.2-ultra enforces max 8 images and <= 4.5 MB total request body
@@ -515,7 +515,7 @@ async def run_evaluation() -> None:
 
 if __name__ == "__main__":
     asyncio.run(run_evaluation())
-    
+
 # ========================================================================
 # OVERALL ACCURACY BY MODEL
 # ========================================================================
@@ -523,6 +523,7 @@ if __name__ == "__main__":
 #        anthropic/claude-haiku-5.5        300      215     71.67
 # deepseek/deepseek-v4.1-flash-1017        300      262     87.33
 #           google/gemini-3.7-flash        300      264     88.00
+#          google/gemini-4-hydrogen        300      265     88.33
 #                 openai/gpt-6-luna        300      250     83.33
 #                z-ai/glm-5.3-flash        300      217     72.33
 
@@ -533,6 +534,7 @@ if __name__ == "__main__":
 #        anthropic/claude-haiku-5.5       68.0         68.0     79.0
 # deepseek/deepseek-v4.1-flash-1017       76.0         93.0     93.0
 #           google/gemini-3.7-flash       73.0         94.0     97.0
+#          google/gemini-4-hydrogen       77.0         93.0     95.0
 #                 openai/gpt-6-luna       75.0         85.0     90.0
 #                z-ai/glm-5.3-flash       70.0         66.0     81.0
 
@@ -543,5 +545,6 @@ if __name__ == "__main__":
 #        anthropic/claude-haiku-5.5                  219                       5                          6           70
 # deepseek/deepseek-v4.1-flash-1017                  266                       3                          5           26
 #           google/gemini-3.7-flash                  266                       0                          3           31
+#          google/gemini-4-hydrogen                  266                      16                          4           14
 #                 openai/gpt-6-luna                  253                      15                          6           26
 #                z-ai/glm-5.3-flash                  220                       2                          8           70
